@@ -18,3 +18,7 @@ Then open http://localhost:3000.
 - `src/components/Flap.tsx` — single animated flap cell
 - `src/components/FlapText.tsx` — array of flaps for a string, with a small per-cell start offset
 - `src/components/Board.tsx` — header + rows
+
+## License
+
+MIT
